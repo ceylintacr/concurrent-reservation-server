@@ -1,0 +1,24 @@
+{
+  "politika": "RR",
+  "isci_sayisi": 3,
+  "kuantum_ms": 20,
+  "baglam_ms": 4,
+  "yaslanma_ms": 40,
+  "roller": {
+    "OGRENCI": { "oncelik": 1, "kota": 2 },
+    "ARASTIRMACI": { "oncelik": 2, "kota": 3 },
+    "TEKNISYEN": { "oncelik": 4, "kota": 5 }
+  },
+  "kaynaklar": [
+    { "id": "Lab", "slot_sayisi": 4 },
+    { "id": "Studio", "slot_sayisi": 3 },
+    { "id": "Printer", "slot_sayisi": 3 }
+  ],
+  "kullanicilar": [
+    { "id": "Defne", "rol": "OGRENCI" },
+    { "id": "Mert", "rol": "OGRENCI" },
+    { "id": "Elif", "rol": "ARASTIRMACI" },
+    { "id": "Can", "rol": "ARASTIRMACI" },
+    { "id": "Deniz", "rol": "TEKNISYEN" }
+  ]
+}

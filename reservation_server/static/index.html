@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservation Server</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="icon.svg" alt="" width="34" height="34">
+    <h1 data-t="title"></h1>
+    <label class="scenario"><span data-t="scenario"></span><select id="scenario"></select></label>
+    <button id="edit" class="button" data-t="edit"></button>
+    <span class="space"></span>
+    <button id="lang" class="plain"></button>
+    <button id="theme" class="plain" aria-label="theme">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="sim" data-t="tabSim"></button>
+      <button role="tab" data-tab="cmp" data-t="tabCmp"></button>
+      <button role="tab" data-tab="live" data-t="tabLive"></button>
+    </nav>
+
+    <section class="settings">
+      <div class="policy" id="policyBox">
+        <div class="segments" id="policies" role="radiogroup"></div>
+        <p id="policyText"></p>
+      </div>
+      <div class="steppers" id="steppers"></div>
+    </section>
+
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <section id="sim" role="tabpanel">
+      <div class="card">
+        <div class="bar">
+          <button id="play" class="button main"></button>
+          <output id="clock"></output>
+          <p id="summary"></p>
+          <a id="download" class="link" download="results.jsonl" data-t="download"></a>
+        </div>
+        <div id="chart" class="chart"></div>
+        <div class="slider"><input id="time" type="range" min="0" value="0" step="1"></div>
+        <p class="legend" id="legend"></p>
+      </div>
+      <div class="columns">
+        <div class="card">
+          <h2 data-t="requests"></h2>
+          <table class="requests"><thead><tr id="requestHead"></tr></thead><tbody id="requests"></tbody></table>
+        </div>
+        <div class="stack">
+          <div class="card"><h2 data-t="queue"></h2><ol id="queue" class="queue"></ol></div>
+          <div class="card"><h2 data-t="slots"></h2><div id="slots" class="slots"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cmp" role="tabpanel" hidden>
+      <div class="card" id="compare"></div>
+      <div class="card"><h2 data-t="diffs"></h2><p class="note" id="diffNote"></p><div class="scroll"><table class="diffs" id="diffs"></table></div></div>
+    </section>
+
+    <section id="live" role="tabpanel" hidden>
+      <div class="card">
+        <div class="bar">
+          <button id="run" class="button main"></button>
+          <label class="inline"><span data-t="speed"></span><select id="slow"></select></label>
+          <p id="liveText"></p>
+        </div>
+        <div id="liveChart" class="chart"></div>
+      </div>
+      <div class="card"><h2 data-t="runs"></h2><p class="note" data-t="runsNote"></p><ol id="runs" class="runs"></ol></div>
+    </section>
+  </main>
+
+  <dialog id="editor">
+    <form method="dialog">
+      <h2 data-t="editTitle"></h2>
+      <p class="note" data-t="editNote"></p>
+      <div class="editors">
+        <label><span data-t="startFile"></span><textarea id="startText" spellcheck="false"></textarea><input type="file" id="startInput" accept=".json"></label>
+        <label><span data-t="requestFile"></span><textarea id="requestText" spellcheck="false"></textarea><input type="file" id="requestInput" accept=".jsonl,.json,.txt"></label>
+      </div>
+      <p id="editError" class="error" role="alert" hidden></p>
+      <div class="end"><button class="button" value="cancel" data-t="cancel"></button><button class="button main" id="apply" type="button" data-t="apply"></button></div>
+    </form>
+  </dialog>
+
+  <script src="texts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{"varis_ms": 0, "islem_ms": 60, "tur": "paket", "kullanici": "Defne", "kalemler": [{"kaynak": "Lab", "slot": 1}, {"kaynak": "Lab", "slot": 2}]}
+{"varis_ms": 0, "islem_ms": 20, "tur": "rezervasyon", "kullanici": "Mert", "kaynak": "Studio", "slot": 1}
+{"varis_ms": 0, "islem_ms": 35, "tur": "rezervasyon", "kullanici": "Elif", "kaynak": "Printer", "slot": 1}
+{"varis_ms": 8, "islem_ms": 15, "tur": "rezervasyon", "kullanici": "Can", "kaynak": "Lab", "slot": 2}
+{"varis_ms": 12, "islem_ms": 25, "tur": "rezervasyon", "kullanici": "Deniz", "kaynak": "Studio", "slot": 1}
+{"varis_ms": 16, "islem_ms": 10, "tur": "rezervasyon", "kullanici": "Mert", "kaynak": "Lab", "slot": 1}
+{"varis_ms": 24, "islem_ms": 45, "tur": "paket", "kullanici": "Elif", "kalemler": [{"kaynak": "Studio", "slot": 2}, {"kaynak": "Studio", "slot": 3}]}
+{"varis_ms": 30, "islem_ms": 10, "tur": "rezervasyon", "kullanici": "Deniz", "kaynak": "Printer", "slot": 1}
+{"varis_ms": 36, "islem_ms": 15, "tur": "rezervasyon", "kullanici": "Can", "kaynak": "Studio", "slot": 3}
+{"varis_ms": 40, "islem_ms": 10, "tur": "iptal", "kullanici": "Mert", "kaynak": "Studio", "slot": 1}
+{"varis_ms": 46, "islem_ms": 30, "tur": "rezervasyon", "kullanici": "Defne", "kaynak": "Printer", "slot": 2}
+{"varis_ms": 52, "islem_ms": 15, "tur": "rezervasyon", "kullanici": "Mert", "kaynak": "Studio", "slot": 1}
+{"varis_ms": 60, "islem_ms": 20, "tur": "rezervasyon", "kullanici": "Deniz", "kaynak": "Lab", "slot": 3}
+{"varis_ms": 66, "islem_ms": 10, "tur": "rezervasyon", "kullanici": "Can", "kaynak": "Printer", "slot": 2}

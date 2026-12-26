@@ -1,0 +1,26 @@
+{
+  "politika": "ONCELIK",
+  "isci_sayisi": 2,
+  "kuantum_ms": 15,
+  "baglam_ms": 4,
+  "yaslanma_ms": 25,
+  "roller": {
+    "MISAFIR": {"oncelik": 1, "kota": 1},
+    "OGRENCI": {"oncelik": 2, "kota": 2},
+    "ARASTIRMACI": {"oncelik": 4, "kota": 3},
+    "TEKNISYEN": {"oncelik": 6, "kota": 5}
+  },
+  "kaynaklar": [
+    {"id": "ODA-A", "slot_sayisi": 3},
+    {"id": "LAB-X", "slot_sayisi": 2},
+    {"id": "GPU-K", "slot_sayisi": 2}
+  ],
+  "kullanicilar": [
+    {"id": "m1", "rol": "MISAFIR"},
+    {"id": "o1", "rol": "OGRENCI"},
+    {"id": "o2", "rol": "OGRENCI"},
+    {"id": "a1", "rol": "ARASTIRMACI"},
+    {"id": "t1", "rol": "TEKNISYEN"},
+    {"id": "hayalet_rol", "rol": "OLMAYAN_ROL"}
+  ]
+}

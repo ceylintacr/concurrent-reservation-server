@@ -1,0 +1,13 @@
+{"no":1,"isci":1,"baslama_ms":0,"bitis_ms":30,"bekleme_ms":0,"durum":"TAMAM"}
+{"no":2,"isci":2,"baslama_ms":0,"bitis_ms":30,"bekleme_ms":0,"durum":"TAMAM"}
+{"no":3,"isci":1,"baslama_ms":62,"bitis_ms":77,"bekleme_ms":62,"durum":"TAMAM"}
+{"no":4,"isci":1,"baslama_ms":34,"bitis_ms":44,"bekleme_ms":29,"durum":"RED","kod":"GECERSIZ_PAKET"}
+{"no":5,"isci":2,"baslama_ms":34,"bitis_ms":44,"bekleme_ms":29,"durum":"RED","kod":"GECERSIZ_PAKET"}
+{"no":6,"isci":1,"baslama_ms":95,"bitis_ms":105,"bekleme_ms":85,"durum":"RED","kod":"BULUNAMADI"}
+{"no":7,"isci":1,"baslama_ms":48,"bitis_ms":58,"bekleme_ms":38,"durum":"RED","kod":"BULUNAMADI"}
+{"no":8,"isci":2,"baslama_ms":72,"bitis_ms":87,"bekleme_ms":57,"durum":"RED","kod":"SAHIP_DEGIL"}
+{"no":9,"isci":2,"baslama_ms":105,"bitis_ms":120,"bekleme_ms":85,"durum":"RED","kod":"KOTA_DOLU"}
+{"no":10,"isci":2,"baslama_ms":48,"bitis_ms":68,"bekleme_ms":23,"durum":"TAMAM"}
+{"no":11,"isci":1,"baslama_ms":81,"bitis_ms":91,"bekleme_ms":6,"durum":"TAMAM"}
+{"no":12,"isci":2,"baslama_ms":91,"bitis_ms":101,"bekleme_ms":11,"durum":"TAMAM"}
+{"ozet":{"toplam_sure_ms":120,"toplam_bekleme_ms":425,"en_uzun_bekleme_ms":85,"baglam_degisimi":10,"tamam":6,"red":6}}
